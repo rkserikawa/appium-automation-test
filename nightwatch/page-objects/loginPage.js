@@ -1,7 +1,10 @@
 const loginPageCommands = {
     addtionalVerificationAlert(){
         this.assert
-            .textContains('@snackbarText',"An additional verification step is required. Please submit the form again.");
+            .textContains(
+                '@snackbarText',
+                "An additional verification step is required. Please submit the form again.",
+                'O login devera ser efetuado com o pedido de verificacao em dois fatores');
         return this;
     },
 

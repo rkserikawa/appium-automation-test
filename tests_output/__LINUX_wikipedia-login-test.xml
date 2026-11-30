@@ -5,9 +5,9 @@
 
   <testsuite name="Wikipedia Android app test" id="wikipedia-login-test"
     errors="0" failures="0" hostname="" package="wikipedia-login-test" skipped="0"
-    tests="2" time="17.70" timestamp="">
+    tests="2" time="17.84" timestamp="">
   
-    <testcase name="Verificar mensagem de verificacao no login" classname="Wikipedia Android app test" time="7.765" assertions="7">
+    <testcase name="Verificar mensagem de verificacao no login" classname="Wikipedia Android app test" time="7.839" assertions="7">
 
     
 
@@ -24,7 +24,7 @@
     
     </testcase>
   
-    <testcase name="Verificar mensagem de usuario ja esta sendo utilizado" classname="Wikipedia Android app test" time="9.274" assertions="7">
+    <testcase name="Verificar mensagem de usuario ja esta sendo utilizado" classname="Wikipedia Android app test" time="9.343" assertions="7">
 
     
 

@@ -11,11 +11,13 @@ describe('Wikipedia Android app test', function() {
     searchPage.searchArticle('BrowserStack');
     app.waitUntil(async function() {
       const contexts = await this.appium.getContexts();
-                
       return contexts.includes('WEBVIEW_org.wikipedia');
     })
     app.appium.setContext('WEBVIEW_org.wikipedia')
-    app.assert.textEquals('.pcs-edit-section-title','BrowserStack');  // command run in webview conte
+    app.assert.textEquals(
+      '.pcs-edit-section-title',
+      'BrowserStack',
+      'A pagina pesquisada sera apresentada ao usuario com sucesso');  // command run in webview context
   });
 
 });

@@ -1,19 +1,28 @@
 const registerPageCommands = {
     usedUsername(){
         this.assert
-            .textContains('@textInputError','The user name "test" is not available. Please choose a different name.');
+            .textContains(
+                '@textInputError',
+                'The user name "test" is not available. Please choose a different name.',
+                'Sera apresentada uma mensagem de erro explicando ao usuario que o nome ja esta sendo utilizado');
         return this;
     },
 
     invalidPassword(){
         this.assert
-            .textContains('@textInputError','The password must be at least 8 characters');
+            .textContains(
+                '@textInputError',
+                'The password must be at least 8 characters',
+                'Sera apresentada uma mensagem de erro explicando ao que a senha precisa ter pelo menos oito caracteres');
         return this;
     },
 
     invalidRepeatPassword(){
         this.assert
-            .textContains('@textInputError',"Passwords don't match");
+            .textContains(
+                '@textInputError',
+                "Passwords don't match",
+                'Sera apresentada uma mensagem de erro explicando ao usuario que o campo confirmacao de senha esta diferente da senha preenchida anteriormente');
         return this;
     },
 
